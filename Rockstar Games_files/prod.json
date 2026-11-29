@@ -1,0 +1,121 @@
+{
+    "microFrontends": {
+        "@rockstargames/modules-core-gif-viewer": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/modules-core-gif-viewer/17.1.2/8ed896f97b89c36f26b492cd2dd7a4b6dc8271773c86bfafe4497ffbd92c6098/remote-entry.js",
+                "metadata": {
+                    "version": "17.1.2",
+                    "gitHead": "2ca2e8c15383a65d8765393f80cce3745676da96"
+                }
+            }
+        ],
+        "@rockstargames/modules-core-newswire-article": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/modules-core-newswire-article/18.1.2/be7182abe24ef455daa3e7d5b02ecaaae93d1e1661605a10739e5210bc25e4c6/remote-entry.js",
+                "metadata": {
+                    "version": "18.1.2",
+                    "gitHead": "3d0a8e968b6b9cdc352776843baea3ecb65dd356"
+                }
+            }
+        ],
+        "@rockstargames/modules-core-videoplayer": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/modules-core-videoplayer/23.0.2/59910335e09e96f70753f2c46ee822e0cf1b0353deeb11ec42f6065f272749e5/remote-entry.js",
+                "metadata": {
+                    "version": "23.0.2",
+                    "gitHead": "2397ab24c7f48dce408de3315c0aa3054652f2d2"
+                }
+            }
+        ],
+        "@rockstargames/modules-gtao-license-plate": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/modules-gtao-license-plate/24.0.2/95dac422d18b6b43f13474072c64be6def59c7dfc35dd4b0d561945fad09a938/remote-entry.js",
+                "metadata": {
+                    "version": "24.0.2",
+                    "gitHead": "2397ab24c7f48dce408de3315c0aa3054652f2d2"
+                }
+            }
+        ],
+        "@rockstargames/sites-careers": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/sites-careers/18.1.6/d98a29c3862b8be97b55f4e2be57d6cafb1915667d40ff296260a842f0b5750d/remote-entry.js",
+                "metadata": {
+                    "version": "18.1.6",
+                    "gitHead": "b6778eeff7ac7895a078a070a5c7649a0d5e5d39"
+                }
+            }
+        ],
+        "@rockstargames/sites-gta-gen9": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/sites-gta-gen9/19.1.6/914026d1e93e11d74b714d2b9bc904cd1f80efefa31f1c9c2276a4965c7d09d9/remote-entry.js",
+                "metadata": {
+                    "version": "19.1.6",
+                    "gitHead": "b6778eeff7ac7895a078a070a5c7649a0d5e5d39"
+                }
+            }
+        ],
+        "@rockstargames/sites-gta-trilogy": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/sites-gta-trilogy/22.1.0/3011c840527906bcb55529b0e1c1351052681c7772483523a78ea27428b8cfaf/remote-entry.js",
+                "metadata": {
+                    "version": "22.1.0",
+                    "gitHead": "d4d43fe80ffcd8fa95a2a7051a584fbc28982d71"
+                }
+            }
+        ],
+        "@rockstargames/sites-gta-tv": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/sites-gta-tv/20.1.0/c01e0dd6e124ecb115d8b87fba6f8d6401be0059198785d860aade0d49eaac8e/remote-entry.js",
+                "metadata": {
+                    "version": "20.1.0",
+                    "gitHead": "d4d43fe80ffcd8fa95a2a7051a584fbc28982d71"
+                }
+            }
+        ],
+        "@rockstargames/sites-legacy": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/sites-legacy/23.0.2/30872f96646e304e20f0383e1b62aaec070914c4bcac31cda94659fb71eec7da/remote-entry.js",
+                "metadata": {
+                    "version": "23.0.2",
+                    "gitHead": "2397ab24c7f48dce408de3315c0aa3054652f2d2"
+                }
+            }
+        ],
+        "@rockstargames/sites-red-dead-online": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/sites-red-dead-online/23.0.2/63cd2cfb90e68816e6f86c76e8eaffde24c14167f22c9885036063e2392462e6/remote-entry.js",
+                "metadata": {
+                    "version": "23.0.2",
+                    "gitHead": "2397ab24c7f48dce408de3315c0aa3054652f2d2"
+                }
+            }
+        ],
+        "@rockstargames/sites-red-dead-redemption-2": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/sites-red-dead-redemption-2/23.0.2/e9af63aedb4504c0ce39ebbd4da867fe0bae7a28a93ddc39bec8b2102b2cf8ef/remote-entry.js",
+                "metadata": {
+                    "version": "23.0.2",
+                    "gitHead": "2397ab24c7f48dce408de3315c0aa3054652f2d2"
+                }
+            }
+        ],
+        "@rockstargames/sites-rockstar-tv": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/sites-rockstar-tv/22.0.2/e2539ff0300eb682438e441a1d24b84ad2ea15e151cd4a95add71063768b0881/remote-entry.js",
+                "metadata": {
+                    "version": "22.0.2",
+                    "gitHead": "2397ab24c7f48dce408de3315c0aa3054652f2d2"
+                }
+            }
+        ],
+        "@rockstargames/sites-rockstargames": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/sites-rockstargames/25.0.3/95f62939827aa09381e4893a1c0d397b0d6e51a62d9f261a40ed692b054f4e1b/remote-entry.js",
+                "metadata": {
+                    "version": "25.0.3",
+                    "gitHead": "8186d819cbd18c775dcb73e631d5e768b4792cd1"
+                }
+            }
+        ]
+    }
+}

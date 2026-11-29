@@ -1,0 +1,22 @@
+{
+    "microFrontends": {
+        "@rockstargames/remote-banner": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/remote-banner/1.44.3/6252e0c6a56be95b5d46f9287ae11f9fd685f7ea/remote-entry.js",
+                "metadata": {
+                    "version": "1.44.3",
+                    "gitHead": "6252e0c6a56be95b5d46f9287ae11f9fd685f7ea"
+                }
+            }
+        ],
+        "@rockstargames/modules-core-header": [
+            {
+                "url": "https://media-rockstargames-com.akamaized.net/mfe-r19/prod/@rockstargames/modules-core-header/25.0.0/98074ef3b63b01445616b2485103a34670dceb8a46feccde22a1136306699850/remote-entry.js",
+                "metadata": {
+                    "version": "25.0.0",
+                    "gitHead": "136564758c4a7767630bddffd54ee47b63e4858a"
+                }
+            }
+        ]
+    }
+}
